@@ -1,11 +1,11 @@
-# Hi, I'm Maybelline Navarro <img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
+# Hi, I'm Maybelline Navarro <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <Br>
 
 <p align="center">
 <img src="https://gist.githubusercontent.com/M4yb33/e82b8046cd60f3dc1d744242a14ef3ca/raw/b4567ef22f05684f874db8a966fb39bc5b1399f9/welcome.svg" width="100%">
 </p>
 
-<h3 align="center">Software Engineering Student • Full Stack Developer • AI Enthusiast</h3>
+<h3 align="center">Software Engineering Student • Full Stack Developer</h3>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/maybelline-navarro-13a776300/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -17,24 +17,23 @@
 
 # 👩‍💻 About Me
 
-```yaml
-Name: Maybelline Navarro
-Role:
-  - Software Engineering Student
-  - Full Stack Developer
 
-Interested In:
-  - Artificial Intelligence
-  - Computer Vision
-  - Backend Development
-  - Mobile Development
-  - Business Intelligence
-  - DevOps
-```
+
+<img align="right" alt="coding" width="200" src="https://imgur.com/c9u88St.png">
+
+
+- 👨‍💻 I'm a **Software Engineering student** and **Full Stack Developer** who enjoys building complete **web and mobile applications** using technologies like React, Node.js, Angular, Django, Spring Boot, Flutter, and many more.
+
+- 🛠️ I enjoy working across the **entire development lifecycle**, from designing intuitive user interfaces to developing backend services, managing databases, integrating **REST APIs**, and deploying applications using modern development and DevOps tools.
+
+- 🚀 **Problem-solving** is one of the things I enjoy most. I'm always excited to take on new challenges, explore new technologies, and keep learning. **Every day is an opportunity to improve**, expand my knowledge, and become a better developer.
+
+- 🤝 Beyond coding, I value **teamwork**, **clear communication**, **responsibility**, and **continuous improvement**. I believe in **finishing every project I start**, writing **clean and maintainable code**, and building **reliable, meaningful solutions** that make a real impact.
+
 
 ---
 
-# 💻 Tech Stack
+# <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"> Tech Stack
 
 ## 👨‍💻 Programming Languages
 
@@ -147,6 +146,9 @@ Interested In:
 ![JUnit](https://img.shields.io/badge/JUnit-25A144?style=for-the-badge&logo=junit5&logoColor=white)
 ![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-000000?style=for-the-badge&logo=java&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-24A0ED?style=for-the-badge&logo=playwright&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-000000?style=for-the-badge&logo=sonarqube&logoColor=white)
 
 ---
 

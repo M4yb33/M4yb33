@@ -305,22 +305,16 @@
   <table align="center" width="100%">
     <tr>
       <td width="50%" align="center">
-        <a href="https://github.com/M4yb33">
-          <img src="https://github-readme-stats.vercel.app/api?username=M4yb33&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="M4yb33 GitHub Stats" width="100%">
-        </a>
+        <img src="https://github-readme-stats-eight.vercel.app/api?username=M4yb33&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" width="100%">
       </td>
       <td width="50%" align="center">
-        <a href="https://github.com/M4yb33">
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=M4yb33&amp;theme=github_dark&amp;hide_border=true" alt="M4yb33 Streak Stats" width="100%">
-        </a>
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=M4yb33&theme=github_dark&hide_border=true" alt="Streak Stats" width="100%">
       </td>
     </tr>
   </table>
 
   <p align="center">
-    <a href="https://github.com/M4yb33">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M4yb33&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Top Languages" width="42%">
-    </a>
+    <img src="https://github-readme-stats-eight.vercel.app/api/top-langs/?username=M4yb33&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" width="42%">
   </p>
 </details>
 

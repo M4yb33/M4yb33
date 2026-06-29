@@ -343,10 +343,6 @@
 </details>
 
 
-<div align="center" style="margin: 50px auto 20px auto; max-width: 600px;">
-  <hr style="border: 0; border-top: 1px solid #222; margin-bottom: 30px; width: 50%;">
-  <h3 style="margin: 0; padding: 0;">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Courier+New&amp;size=22&amp;color=FFFFFF&amp;center=true&amp;vCenter=true&amp;width=550&amp;height=60&amp;duration=3500&amp;lines=%2F%2F+Thanks+for+visiting+the+core_ ;+Let%27s+build+something+robust+together.;%24+Open+for+strategic+collaborations." alt="Typing SVG">
-  </h3>
-</div>
-
+<p align="center" style="margin-top: 40px;">
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&amp;size=22&amp;duration=3500&amp;pause=1000&amp;color=FFFFFF&amp;center=true&amp;vCenter=true&amp;width=550&amp;height=60&amp;lines=%2F%2F+Thanks+for+visiting+the+core_ ;Let's+build+something+robust+together.;%24+Open+for+strategic+collaborations." alt="Typing SVG">
+</p>

@@ -1,19 +1,22 @@
 <div align="center" style="margin-bottom: 10px; width: 100%;">
-  <h1>
-    Hi, I'm <strong>Maybelline Navarro</strong> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" style="pointer-events: none; display: inline-block; vertical-align: middle; margin-left: 12px;">
+  <h1 style="font-family: 'Courier New', monospace; font-size: 30px; margin: 0; color: #fff; display: inline-block; vertical-align: middle;">
+    Hi, I'm <strong>Maybelline Navarro</strong>
   </h1>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" style="pointer-events: none; display: inline-block; vertical-align: middle; margin-left: 12px;">
 </div>
-<hr style="border: 0; border-top: 1px dashed #333; margin: 0 auto 25px auto; max-width: 500px;">
+<hr style="border: 0; border-top: 1px dashed #222; margin: 0 auto 25px auto; max-width: 500px;">
 
 <p align="center">
 <img src="https://gist.githubusercontent.com/M4yb33/e82b8046cd60f3dc1d744242a14ef3ca/raw/b4567ef22f05684f874db8a966fb39bc5b1399f9/welcome.svg" width="100%">
 </p>
 
-<h3 align="center">Software Engineering Student • Full Stack Developer</h3>
+<h3 align="center" style="font-family: 'Courier New', monospace; color: #888; letter-spacing: 1px;">
+  Software Engineering Student • Full Stack Developer
+</h3>
 
 ---
 
-<h3 align="center">Connect with me: <img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width = 32px /></h3>
+<h2 align="center" style="font-family: 'Courier New', monospace;">Connect with me <img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width = 32px /></h2>
 
 
 <p align="center">
@@ -24,7 +27,7 @@
 
 ---
 
-# <p align="center">👩‍💻 About Me</p>
+<h2 align="center" style="font-family: 'Courier New', monospace;">👩‍💻 About Me</h2>
 
 <img align="right" alt="coding" width="200" src="https://imgur.com/c9u88St.png">
 
@@ -38,9 +41,11 @@
 
 ---
 
-# <p align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"> Tech Stack</p>
-
-<p align="center">
+<div align="center" style="margin: 45px 0 25px 0; width: 100%;">
+  <h1 style="font-family: 'Courier New', monospace; margin: 0; display: inline-block; vertical-align: middle; color: #fff;">
+    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&amp;rid=giphy.gif" width="26" style="vertical-align: middle; margin-right: 12px; pointer-events: none;">Tech Stack
+  </h1>
+</div>
 
 ## <p align="center">👨‍💻 Programming Languages</p>
 
@@ -175,65 +180,64 @@
 </p>
 
 ---
+<!-- TÍTULO PRINCIPAL DE LA SECCIÓN -->
+<div align="center" style="margin: 45px 0 25px 0; width: 100%;">
+  <h2 style="font-family: 'Courier New', monospace; margin: 0; display: inline-block; vertical-align: middle; color: #fff;">
+    Github Stats <img src="https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width="35" style="vertical-align: middle; margin-left: 10px; pointer-events: none;">
+  </h2>
+</div>
 
-# <p align="center">Github Stats <img src = "https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width = 35px>
+<!-- BLOQUE EXPANDIBLE 1: GITHUB PROFILE STATS -->
+<details style="margin-bottom: 15px;">
+  <summary style="font-family: 'Courier New', monospace; cursor: pointer; color: #888; font-weight: bold;">📊 Github Profile Stats</summary>
+  <br>
+  <table align="center">
+    <tr>
+      <td width="50%">
+        <img src="https://github-readme-stats.vercel.app/api?username=M4yb33&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true"/>
+      </td>
+      <td width="50%">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=M4yb33&amp;theme=github_dark&amp;hide_border=true"/>
+      </td>
+    </tr>
+  </table>
+  <p align="center">
+    <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M4yb33&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true"/>
+  </p>
+</details>
 
-<table align="center">
-<tr>
-<td width="50%">
+<!-- BLOQUE EXPANDIBLE 2: GITHUB ACTIVITY -->
+<details style="margin-bottom: 30px;">
+  <summary style="font-family: 'Courier New', monospace; cursor: pointer; color: #888; font-weight: bold;">📈 Github Activity</summary>
+  <br>
+  <p align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M4yb33&amp;theme=github_dark"/>
+  </p>
+  <table align="center">
+    <tr>
+      <td>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=M4yb33&amp;theme=github_dark"/>
+      </td>
+      <td>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M4yb33&amp;theme=github_dark&amp;utcOffset=-5"/>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M4yb33&amp;theme=github_dark"/>
+      </td>
+      <td>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=M4yb33&amp;theme=github_dark"/>
+      </td>
+    </tr>
+  </table>
+</details>
 
-<img src="https://github-readme-stats.vercel.app/api?username=M4yb33&show_icons=true&theme=github_dark&hide_border=true"/>
 
-</td>
+<div align="center" style="margin: 50px auto 20px auto; max-width: 600px;">
+  <hr style="border: 0; border-top: 1px solid #222; margin-bottom: 30px; width: 50%;">
+  <h3 style="margin: 0; padding: 0;">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Courier+New&amp;size=22&amp;color=FFFFFF&amp;center=true&amp;vCenter=true&amp;width=550&amp;height=60&amp;duration=3500&amp;lines=%2F%2F+Thanks+for+visiting+the+core_ ;+Let%27s+build+something+robust+together.;%24+Open+for+strategic+collaborations." alt="Typing SVG">
+  </h3>
+</div>
 
-<td width="50%">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=M4yb33&theme=github_dark&hide_border=true"/>
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M4yb33&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
-
----
-
-# <p align="center">📈 Code Chronicles & Insights</p>
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M4yb33&theme=github_dark"/>
-</p>
-
-<table align="center">
-
-<tr>
-<td>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=M4yb33&theme=github_dark"/>
-
-</td>
-
-<td>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M4yb33&theme=github_dark&utcOffset=-5"/>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M4yb33&theme=github_dark"/>
-
-</td>
-
-<td>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=M4yb33&theme=github_dark"/>
-
-</td>
-</tr>
-
-</table>

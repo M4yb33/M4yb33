@@ -53,11 +53,10 @@
 ---
 
 <div align="center" style="margin: 45px 0 25px 0; width: 100%;">
-  <h1 style="font-family: 'Courier New', monospace; margin: 0; display: inline-block; vertical-align: middle; color: #fff;">
+  <h2 style="font-family: 'Courier New', monospace; margin: 0; display: inline-block; vertical-align: middle; color: #fff;">
     <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&amp;rid=giphy.gif" width="26" style="vertical-align: middle; margin-right: 12px; pointer-events: none;">Tech Stack
-  </h1>
+  </h2>
 </div>
-<!-- CONTENEDOR GENERAL DEL TECH STACK -->
 <div align="center" style="width: 100%;">
 
   <h4 style="font-family: 'Courier New', monospace; color: #cccaca; margin-top: 25px;">👨‍💻 Programming Languages</h4>
@@ -199,6 +198,82 @@
     <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="SQL">
   </p>
 
+</div>
+
+---
+
+<div style="margin: 40px 0; width: 100%;">
+  <h2 align="center" style="font-family: 'Courier New', monospace; color: #fff; margin-bottom: 30px;">🚀 Featured Projects</h2>
+
+  <table width="100%" style="font-family: 'Courier New', monospace; border-collapse: collapse; margin-bottom: 20px;">
+    <tr>
+      <td width="75%" style="vertical-align: top; padding: 10px 0;">
+        <span style="color: #58a6ff; font-weight: bold; font-size: 18px;">🎓 Academic Events</span> 
+        <span style="color: #6e7681; font-size: 12px;">• Full Stack Developer</span><br>
+        <span style="color: #8b949e; font-size: 14px; display: inline-block; margin: 5px 0 10px 0;">Academic event management platform designed for the Faculty of Systems, Electronics and Industrial Engineering. Streamlines registration, certificate generation, and real-time statistics.</span><br>
+        <code style="color: #79c0ff; background: #161b22; padding: 4px 8px; border-radius: 4px; font-size: 12px;">React • Node.js • Express • PostgreSQL • Docker</code>
+      </td>
+      <td width="25%" align="right" style="vertical-align: middle;">
+        <a href="https://github.com/Andriu-Dex/AcademicEvents" target="_blank">
+          <img src="https://img.shields.io/badge/Repository-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" style="border-radius: 4px;">
+        </a>
+      </td>
+    </tr>
+  </table>
+
+  <hr style="border: 0; border-top: 1px dashed #222; margin: 15px 0;">
+
+  <table width="100%" style="font-family: 'Courier New', monospace; border-collapse: collapse; margin-bottom: 20px;">
+    <tr>
+      <td width="75%" style="vertical-align: top; padding: 10px 0;">
+        <span style="color: #58a6ff; font-weight: bold; font-size: 18px;">⚙️ Iron Zone ERP</span> 
+        <span style="color: #6e7681; font-size: 12px;">• Odoo Developer</span><br>
+        <span style="color: #8b949e; font-size: 14px; display: inline-block; margin: 5px 0 10px 0;">Enterprise Resource Planning (ERP) solution developed with Odoo 18, including business modules, payment integration, automated testing, and continuous integration workflows.</span><br>
+        <code style="color: #79c0ff; background: #161b22; padding: 4px 8px; border-radius: 4px; font-size: 12px;">Odoo 18 • Python • Stripe • Playwright • GitHub Actions</code>
+      </td>
+      <td width="25%" align="right" style="vertical-align: middle;">
+        <a href="https://github.com/JoelBonillaG/iron_zone_odoo_das" target="_blank">
+          <img src="https://img.shields.io/badge/Repository-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" style="border-radius: 4px;">
+        </a>
+      </td>
+    </tr>
+  </table>
+
+  <hr style="border: 0; border-top: 1px dashed #222; margin: 15px 0;">
+
+  <table width="100%" style="font-family: 'Courier New', monospace; border-collapse: collapse; margin-bottom: 20px;">
+    <tr>
+      <td width="75%" style="vertical-align: top; padding: 10px 0;">
+        <span style="color: #58a6ff; font-weight: bold; font-size: 18px;">🏢 Stratium Corporate Website</span> 
+        <span style="color: #6e7681; font-size: 12px;">• Frontend Developer</span><br>
+        <span style="color: #8b949e; font-size: 14px; display: inline-block; margin: 5px 0 10px 0;">Corporate website featuring a complete blog management module with WYSIWYG editing, category filtering, responsive design, and local content persistence.</span><br>
+        <code style="color: #79c0ff; background: #161b22; padding: 4px 8px; border-radius: 4px; font-size: 12px;">Angular 19 • TypeScript • Tailwind CSS • Reactive Forms</code>
+      </td>
+      <td width="25%" align="right" style="vertical-align: middle;">
+        <a href="https://github.com/JosueGarciaAbata/team-corporate" target="_blank">
+          <img src="https://img.shields.io/badge/Repository-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" style="border-radius: 4px;">
+        </a>
+      </td>
+    </tr>
+  </table>
+
+  <hr style="border: 0; border-top: 1px dashed #222; margin: 15px 0;">
+
+  <table width="100%" style="font-family: 'Courier New', monospace; border-collapse: collapse; margin-bottom: 20px;">
+    <tr>
+      <td width="75%" style="vertical-align: top; padding: 10px 0;">
+        <span style="color: #58a6ff; font-weight: bold; font-size: 18px;">🛒 Proyecto Válido</span> 
+        <span style="color: #6e7681; font-size: 12px;">• Full Stack Developer</span><br>
+        <span style="color: #8b949e; font-size: 14px; display: inline-block; margin: 5px 0 10px 0;">Distributed e-commerce platform built with a microservices architecture, including web and mobile applications, REST/SOAP services, load balancing, and CMS integration.</span><br>
+        <code style="color: #79c0ff; background: #161b22; padding: 4px 8px; border-radius: 4px; font-size: 12px;">Node.js • React • Flutter • Microservices • NGINX</code>
+      </td>
+      <td width="25%" align="right" style="vertical-align: middle;">
+        <a href="https://github.com/NIXON-HS/ProyectoValido" target="_blank">
+          <img src="https://img.shields.io/badge/Repository-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" style="border-radius: 4px;">
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---

@@ -301,18 +301,26 @@
 <details style="margin-bottom: 15px;">
   <summary style="font-family: 'Courier New', monospace; cursor: pointer; color: #888; font-weight: bold;">📊 Github Profile Stats</summary>
   <br>
-  <table align="center">
+  
+  <table align="center" width="100%">
     <tr>
-      <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=M4yb33&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true"/>
+      <td width="50%" align="center">
+        <a href="https://github.com/M4yb33">
+          <img src="https://github-readme-stats.vercel.app/api?username=M4yb33&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="M4yb33 GitHub Stats" width="100%">
+        </a>
       </td>
-      <td width="50%">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=M4yb33&amp;theme=github_dark&amp;hide_border=true"/>
+      <td width="50%" align="center">
+        <a href="https://github.com/M4yb33">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=M4yb33&amp;theme=github_dark&amp;hide_border=true" alt="M4yb33 Streak Stats" width="100%">
+        </a>
       </td>
     </tr>
   </table>
+
   <p align="center">
-    <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M4yb33&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true"/>
+    <a href="https://github.com/M4yb33">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M4yb33&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Top Languages" width="42%">
+    </a>
   </p>
 </details>
 
@@ -343,6 +351,9 @@
 </details>
 
 
-<p align="center" style="margin-top: 40px;">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&amp;size=22&amp;duration=3500&amp;pause=1000&amp;color=FFFFFF&amp;center=true&amp;vCenter=true&amp;width=550&amp;height=60&amp;lines=%2F%2F+Thanks+for+visiting+the+core_ ;Let's+build+something+robust+together.;%24+Open+for+strategic+collaborations." alt="Typing SVG">
-</p>
+<div align="center" style="margin: 50px auto 20px auto; max-width: 600px;">
+  <hr style="border: 0; border-top: 1px solid #222; margin-bottom: 30px; width: 50%;">
+  <h3 style="margin: 0; padding: 0;">
+    <img src="https://gist.githubusercontent.com/M4yb33/a5e2911fa5e97ca8e228c6b675cc9cbb/raw/290aa531989e198a5f662f343cc39f34559849bf/Typing.svg" alt="Typing SVG" width="550">
+  </h3>
+</div>

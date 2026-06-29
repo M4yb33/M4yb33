@@ -35,6 +35,11 @@
   
   <ul style="font-family: 'Courier New', monospace; font-size: 14px; color: #aaa; line-height: 1.6; list-style-type: none; padding-left: 0;">
     <li style="margin-bottom: 15px;">
+      <p style="font-family: 'Courier New', monospace; color: #888; margin: 0 0 12px 0; font-size: 15px;">
+        <strong>🎓 Universidad Técnica de Ambato</strong> - Software Engineering Student, 6th Semester
+      </p>
+    </li>
+    <li style="margin-bottom: 15px;">
       👨‍💻 I'm a <strong>Software Engineering student</strong> and <strong>Full Stack Developer</strong> who enjoys building complete <strong>web and mobile applications</strong> using technologies like React, Node.js, Angular, Django, Spring Boot, Flutter, and many more.
     </li>
     <li style="margin-bottom: 15px;">
@@ -48,6 +53,16 @@
     </li>
   </ul>
 </div>
+
+<div align="center">
+  <p style="font-family: 'Courier New', monospace; color: #888; margin: 25px 0;">
+    <strong>📍 Location:</strong> Ambato, Ecuador &nbsp;&nbsp; | &nbsp;&nbsp; <strong>🌐 English:</strong> Intermediate
+  </p>
+  <p style="font-family: 'Courier New', monospace; color: #aaa; font-size: 14px;">
+    <strong>🤝 Soft Skills:</strong> Teamwork • Communication • Responsibility • Continuous Learning
+  </p>
+</div>
+
 <br clear="all" />
 
 ---

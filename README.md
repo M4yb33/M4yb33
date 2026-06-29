@@ -305,7 +305,7 @@
   <table align="center" width="100%">
     <tr>
       <td width="50%" align="center">
-        <img src="https://github-readme-stats-eight.vercel.app/api?username=M4yb33&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" width="100%">
+        <img src="https://github-stats-extended.vercel.app/api?username=M4yb33&show_icons=true&theme=github_dark&hide_border=true&v=25" alt="GitHub Stats" width="100%">
       </td>
       <td width="50%" align="center">
         <img src="https://github-readme-streak-stats.herokuapp.com/?user=M4yb33&theme=github_dark&hide_border=true" alt="Streak Stats" width="100%">
@@ -314,7 +314,7 @@
   </table>
 
   <p align="center">
-    <img src="https://github-readme-stats-eight.vercel.app/api/top-langs/?username=M4yb33&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" width="42%">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=M4yb33&layout=compact&theme=github_dark&hide_border=true&v=25" alt="Top Languages" width="42%">
   </p>
 </details>
 
